@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh OpenNebula VM targets every 10 seconds
+
+[Timer]
+OnBootSec=10s
+OnUnitActiveSec=10s
+AccuracySec=1s
+Unit=one-discover-targets.service
+
+[Install]
+WantedBy=timers.target

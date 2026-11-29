@@ -1,0 +1,2 @@
+# Autoscaler và discovery chỉ dùng thư viện chuẩn của Python 3.
+# Không cần cài thêm package để chạy hai script này.

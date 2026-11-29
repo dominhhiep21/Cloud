@@ -1,0 +1,23 @@
+Trích log autoscaler (thời gian thực tế, có thể lệch vài giây)
+
+10:12:27  CPU 79,1%   1 VM
+10:12:43  CPU 99,2%   1 VM
+10:12:59  CPU 99,5%   high=1
+10:13:14  CPU 99,5%   high=2
+10:13:17  SCALE OUT   tạo autoscale-1795947194 (VM 6)
+10:13:33  CPU 99,1%   2 VM
+...
+10:14:19  CPU 18,5%   2 VM
+10:14:35  CPU 0,8%    low=1
+10:14:50  CPU 0,7%    low=2
+10:15:05  CPU 58,7%   (VM mới cài agent, CPU còn dao động)
+...
+10:15:36  CPU 3,1%    low=1
+10:15:51  CPU 0,7%    low=2
+10:15:52  SCALE IN    xóa VM 6
+10:16:07  CPU 26,1%   1 VM
+
+Ghi chú:
+- Autoscaler dùng ngưỡng 80/20, 3 lần liên tiếp, cooldown 60 giây.
+- VM mới cần thời gian cài node_exporter nên CPU có thể cao tạm thời.
+- Log đầy đủ: `journalctl -u one-autoscaler` trên front-end.

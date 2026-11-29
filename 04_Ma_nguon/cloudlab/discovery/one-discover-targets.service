@@ -1,0 +1,12 @@
+[Unit]
+Description=Update Prometheus targets from OpenNebula VMs
+After=opennebula.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=oneadmin
+Group=oneadmin
+Environment=HOME=/var/lib/one
+Environment=ONE_AUTH=/var/lib/one/.one/one_auth
+ExecStart=/usr/local/bin/one-discover-targets.py

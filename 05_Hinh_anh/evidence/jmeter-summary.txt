@@ -1,0 +1,14 @@
+JMeter 5.6.3 - CloudLab load test
+Plan: 50 threads, ramp 5s, duration 120s
+Target: http://127.0.0.1:18080/ (SSH tunnel -> nginx in VM 172.16.100.3)
+
+Kết quả:
+- Tổng request: 824.386
+- Throughput: 6.866,8 request/giây
+- Thời gian phản hồi trung bình: 7 ms
+- Min: 1 ms
+- Max: 63 ms
+- Lỗi: 0 (0,00%)
+
+Ghi chú: số liệu lấy từ lần chạy ngày 29/11/2026 trên laptop thử nghiệm.
+Kết quả có thể thay đổi theo tải của host và cấu hình VM.

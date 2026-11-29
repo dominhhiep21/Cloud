@@ -1,0 +1,22 @@
+NAME = "ubuntu-web"
+CPU = 1
+VCPU = 1
+MEMORY = 1024
+DISK = [ IMAGE = "Ubuntu 24.04" ]
+NIC = [ NETWORK = "vnet" ]
+GRAPHICS = [ TYPE = "VNC", LISTEN = "0.0.0.0" ]
+CONTEXT = [
+  NETWORK = "YES",
+  SSH_PUBLIC_KEY = "$USER[SSH_PUBLIC_KEY]",
+  USER_DATA = "#cloud-config
+hostname: ubuntu-web
+runcmd:
+  - |
+    sed -i 's|http://archive.ubuntu.com/ubuntu|http://vn.archive.ubuntu.com/ubuntu|g; s|http://security.ubuntu.com/ubuntu|http://vn.archive.ubuntu.com/ubuntu|g' /etc/apt/sources.list.d/ubuntu.sources
+    apt-get update
+    DEBIAN_FRONTEND=noninteractive apt-get install -y nginx prometheus-node-exporter
+    systemctl enable --now nginx
+    systemctl enable --now prometheus-node-exporter
+    echo web-install-ok > /var/tmp/web-install-ok
+"
+]

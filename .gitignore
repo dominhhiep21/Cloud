@@ -1,0 +1,53 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Logs and JMeter results
+*.log
+*.jtl
+
+# Keep JMeter test plans
+!*.jmx
+
+# Large artifacts: downloads, ISO, VM images
+downloads/
+*.iso
+*.img
+*.vhd
+*.vhdx
+*.qcow2
+*.vmdk
+*.ova
+*.ovf
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+opencode.json
+
+# Tool state
+.ua/
+.understand-anything/
+
+# Keep documentation, report, images, evidence
+!*.md
+!*.docx
+!05_Hinh_anh/**/*.png
+!05_Hinh_anh/**/*.jpg
+!05_Hinh_anh/**/*.jpeg
+!05_Hinh_anh/**/*.gif
+!05_Hinh_anh/**/*.webp
+!05_Hinh_anh/**/*.svg
+!05_Hinh_anh/**/*.drawio
+!05_Hinh_anh/**/*.txt
+!Project_details.pdf
+
+# OS junk
+Thumbs.db
+.DS_Store

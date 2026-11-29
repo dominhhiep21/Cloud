@@ -1,0 +1,25 @@
+[Unit]
+Description=OpenNebula CPU autoscaler
+After=opennebula.service prometheus.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=oneadmin
+Group=oneadmin
+Environment=HOME=/var/lib/one
+Environment=ONE_AUTH=/var/lib/one/.one/one_auth
+Environment=TEMPLATE_ID=1
+Environment=HIGH=80
+Environment=LOW=20
+Environment=MIN_VMS=1
+Environment=MAX_VMS=2
+Environment=INTERVAL=15
+Environment=COOLDOWN=60
+Environment=CONSEC=3
+ExecStart=/usr/local/bin/one-autoscaler.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

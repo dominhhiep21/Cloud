@@ -1,0 +1,44 @@
+{
+  "dashboard": {
+    "id": null,
+    "uid": "cloudlab",
+    "title": "CloudLab - OpenNebula VMs",
+    "tags": ["cloudlab"],
+    "timezone": "browser",
+    "schemaVersion": 39,
+    "version": 0,
+    "refresh": "10s",
+    "panels": [
+      {
+        "id": 1,
+        "type": "timeseries",
+        "title": "CPU usage (%)",
+        "gridPos": {"h": 9, "w": 16, "x": 0, "y": 0},
+        "datasource": {"type": "prometheus", "uid": "prometheus"},
+        "targets": [
+          {
+            "refId": "A",
+            "expr": "100 - (avg by(instance) (rate(node_cpu_seconds_total{mode=\"idle\"}[1m])) * 100)",
+            "legendFormat": "{{vm_name}}"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "type": "stat",
+        "title": "Active VMs",
+        "gridPos": {"h": 9, "w": 8, "x": 16, "y": 0},
+        "datasource": {"type": "prometheus", "uid": "prometheus"},
+        "targets": [
+          {
+            "refId": "A",
+            "expr": "count(up{job=\"opennebula-vms\"} == 1)",
+            "legendFormat": "VMs"
+          }
+        ]
+      }
+    ]
+  },
+  "overwrite": true
+}
+
