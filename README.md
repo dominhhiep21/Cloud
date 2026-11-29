@@ -14,8 +14,8 @@ CloudLab là một private cloud thu nhỏ chạy trên một laptop Windows dù
 
 | Hạng mục | Đường dẫn |
 |---|---|
-| Báo cáo | [01_Bao_cao/](01_Bao_cao/) — [Bao_cao.docx](01_Bao_cao/Bao_cao.docx) và [Bao_cao.md](01_Bao_cao/Bao_cao.md) |
-| Hướng dẫn cài đặt | [02_Huong_dan_cai_dat/](02_Huong_dan_cai_dat/) — [Huong_dan_cai_dat.docx](02_Huong_dan_cai_dat/Huong_dan_cai_dat.docx) và [.md](02_Huong_dan_cai_dat/Huong_dan_cai_dat.md) |
+| Báo cáo | [01_Bao_cao/](01_Bao_cao/) — [PDF](01_Bao_cao/Bao_cao.pdf), [DOCX](01_Bao_cao/Bao_cao.docx), [Markdown](01_Bao_cao/Bao_cao.md) |
+| Hướng dẫn cài đặt | [02_Huong_dan_cai_dat/](02_Huong_dan_cai_dat/) — [PDF](02_Huong_dan_cai_dat/Huong_dan_cai_dat.pdf), [DOCX](02_Huong_dan_cai_dat/Huong_dan_cai_dat.docx), [Markdown](02_Huong_dan_cai_dat/Huong_dan_cai_dat.md) |
 | Mô tả mã nguồn | [03_Mo_ta_bo_ma_nguon/Mo_ta_ma_nguon.md](03_Mo_ta_bo_ma_nguon/Mo_ta_ma_nguon.md) |
 | Mã nguồn | [04_Ma_nguon/cloudlab/](04_Ma_nguon/cloudlab/) |
 | Kiến trúc chi tiết | [04_Ma_nguon/cloudlab/docs/KIEN_TRUC.md](04_Ma_nguon/cloudlab/docs/KIEN_TRUC.md) |
